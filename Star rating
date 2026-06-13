@@ -1,0 +1,15 @@
+user_input=input("how many stars do u want to give(1-5): ")
+
+try:
+  rating=int(user_input)
+  if 1<=rating<=5:
+    filled_stars="★"*rating
+    empty_stars="☆"*(5-rating)
+    print(f"thank u! your rating: {filled_stars}{empty_stars} ({rating/5})")
+
+  else:
+    print("pls choose a number between 1 to 5")
+
+except ValueError:
+  print("error: pls enter a whole number")
+
